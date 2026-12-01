@@ -7,7 +7,7 @@ category: "Number theory & arithmetic geometry"
 discipline: "Mathematics"
 status: "live"
 url: "https://agi.alignment.id/p/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/"
-repo: "https://github.com/AIignment/agiathome"
+repo: "https://github.com/AIignment/landau-s-fourth-problem-on-primes-of-the-form-n-2-1"
 verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
 tags:
   - agihome/program
