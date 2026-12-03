@@ -4,7 +4,7 @@ type: step
 program: "landau-s-fourth-problem-on-primes-of-the-form-n-2-1"
 title: "Map barriers, subcases & attack frontier for Landau's Fourth Problem on Primes of the Form n^2+1"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/landau-s-fourth-problem-on-primes-of-the-form-n
 tags:
   - agihome/step
   - agihome/program/landau-s-fourth-problem-on-primes-of-the-form-n-2-1
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Landau's Fourth Problem on Primes of the Form n^2+1
 
-Program: [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/index|Landau's Fourth Problem on Primes of the Form n^2+1]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/index|Landau's Fourth Problem on Primes of the Form n^2+1]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 

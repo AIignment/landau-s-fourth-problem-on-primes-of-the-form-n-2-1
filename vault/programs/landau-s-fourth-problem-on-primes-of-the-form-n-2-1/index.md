@@ -25,8 +25,8 @@ Prove or disprove that there are infinitely many primes of the form n^2+1 with n
 
 ## Steps
 
-- [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/pm-179-formalize|Formalize Landau's Fourth Problem on Primes of the Form n^2+1 in Lean 4]] `open` · w20
-- [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/pm-179-frontier|Map barriers, subcases & attack frontier for Landau's Fourth Problem on Primes of the Form n^2+1]] `open` · w30
+- [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/pm-179-formalize|Formalize Landau's Fourth Problem on Primes of the Form n^2+1 in Lean 4]] `verified` · w20
+- [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/pm-179-frontier|Map barriers, subcases & attack frontier for Landau's Fourth Problem on Primes of the Form n^2+1]] `verified` · w30
 
 <!-- agihome:end -->
 
