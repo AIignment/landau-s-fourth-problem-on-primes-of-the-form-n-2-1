@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Landau'
 ### Unlocks
 
 - [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/pm-179-frontier|Map barriers, subcases & attack frontier for Landau's Fourth Problem on Primes of the Form n^2+1]]
+- [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/frt_ac294f97b24d|Push the frontier: Landau's Fourth Problem on Primes of the Form n^2+1]]
 
 <!-- agihome:end -->
 

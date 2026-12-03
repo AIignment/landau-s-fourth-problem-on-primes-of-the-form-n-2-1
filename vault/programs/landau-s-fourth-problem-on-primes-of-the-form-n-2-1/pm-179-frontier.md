@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/pm-179-formalize|Formalize Landau's Fourth Problem on Primes of the Form n^2+1 in Lean 4]]
 
+### Unlocks
+
+- [[programs/landau-s-fourth-problem-on-primes-of-the-form-n-2-1/frt_ac294f97b24d|Push the frontier: Landau's Fourth Problem on Primes of the Form n^2+1]]
+
 <!-- agihome:end -->
 
 ## Notes
